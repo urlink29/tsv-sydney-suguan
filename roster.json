@@ -1,14 +1,14 @@
 {
   "rosterType": "T1R",
-  "monthType": "T1M",
-  "resetToken": "20261123145748",
+  "monthType": "T2M",
+  "resetToken": "20261130165303",
   "roster": {
-    "weekLabel": "Nov 23 to Nov 29, 2026",
-    "storageKey": "tsv_sigs_nov23tonov292026",
+    "weekLabel": "Nov 30 to Dec 06, 2026",
+    "storageKey": "tsv_sigs_nov30todec062026",
     "rows": [
       {
         "day": "Mon",
-        "date": "23 Nov 2026",
+        "date": "30 Nov 2026",
         "time": "PM - Any Activity",
         "duty": "TSV Admin",
         "name": "Ronnie Cunanan",
@@ -16,7 +16,7 @@
       },
       {
         "day": "Tue",
-        "date": "24 Nov 2026",
+        "date": "01 Dec 2026",
         "time": "PM - Any Activity",
         "duty": "TSV Admin",
         "name": "Jay Beltran",
@@ -24,15 +24,15 @@
       },
       {
         "day": "Wed",
-        "date": "25 Nov 2026",
+        "date": "02 Dec 2026",
         "time": "6:30 AM Worship Service",
         "duty": "TSV Admin",
-        "name": "Jacob Abinguna",
-        "id": "jacob-abinguna"
+        "name": "Jay Beltran",
+        "id": "jay-beltran"
       },
       {
         "day": "Wed",
-        "date": "25 Nov 2026",
+        "date": "02 Dec 2026",
         "time": "6:30 AM Worship Service",
         "duty": "HVO",
         "name": "TBA",
@@ -41,15 +41,15 @@
       },
       {
         "day": "Wed",
-        "date": "25 Nov 2026",
+        "date": "02 Dec 2026",
         "time": "6:30 AM Worship Service",
         "duty": "AV Monitor",
-        "name": "Jay Beltran",
-        "id": "jay-beltran"
+        "name": "Jacob Abinguna",
+        "id": "jacob-abinguna"
       },
       {
         "day": "Wed",
-        "date": "25 Nov 2026",
+        "date": "02 Dec 2026",
         "time": "8:00 PM Worship Service",
         "duty": "TSV Admin",
         "name": "Robbie Galvez",
@@ -57,7 +57,7 @@
       },
       {
         "day": "Wed",
-        "date": "25 Nov 2026",
+        "date": "02 Dec 2026",
         "time": "8:00 PM Worship Service",
         "duty": "HVO",
         "name": "TBA",
@@ -66,7 +66,7 @@
       },
       {
         "day": "Wed",
-        "date": "25 Nov 2026",
+        "date": "02 Dec 2026",
         "time": "8:00 PM Worship Service",
         "duty": "AV Monitor",
         "name": "Arden Galvez",
@@ -74,23 +74,23 @@
       },
       {
         "day": "Thu",
-        "date": "26 Nov 2026",
+        "date": "03 Dec 2026",
         "time": "PM - Any Activity",
         "duty": "TSV Admin",
-        "name": "Ronnie Cunanan",
-        "id": "ronnie-cunanan"
+        "name": "Ethan Au",
+        "id": "ethan-au"
       },
       {
         "day": "Fri",
-        "date": "27 Nov 2026",
+        "date": "04 Dec 2026",
         "time": "PM - Any Activity",
         "duty": "TSV Admin",
-        "name": "Jay Beltran",
-        "id": "jay-beltran"
+        "name": "Jonathan Au",
+        "id": "jonathan-au"
       },
       {
         "day": "Sat",
-        "date": "28 Nov 2026",
+        "date": "05 Dec 2026",
         "time": "6:00 PM Worship Service",
         "duty": "TSV Admin",
         "name": "Arden Galvez",
@@ -98,7 +98,7 @@
       },
       {
         "day": "Sat",
-        "date": "28 Nov 2026",
+        "date": "05 Dec 2026",
         "time": "6:00 PM Worship Service",
         "duty": "HVO",
         "name": "TBA",
@@ -107,7 +107,7 @@
       },
       {
         "day": "Sat",
-        "date": "28 Nov 2026",
+        "date": "05 Dec 2026",
         "time": "6:00 PM Worship Service",
         "duty": "AV Monitor",
         "name": "Robbie Galvez",
@@ -115,15 +115,15 @@
       },
       {
         "day": "Sun",
-        "date": "29 Nov 2026",
+        "date": "06 Dec 2026",
         "time": "8:00 AM Worship Service",
         "duty": "TSV Admin",
-        "name": "Jay Beltran",
-        "id": "jay-beltran"
+        "name": "Bryan Catacutan",
+        "id": "bryan-catacutan"
       },
       {
         "day": "Sun",
-        "date": "29 Nov 2026",
+        "date": "06 Dec 2026",
         "time": "8:00 AM Worship Service",
         "duty": "HVO",
         "name": "TBA",
@@ -132,11 +132,11 @@
       },
       {
         "day": "Sun",
-        "date": "29 Nov 2026",
+        "date": "06 Dec 2026",
         "time": "8:00 AM Worship Service",
         "duty": "AV Monitor",
-        "name": "Bryan Catacutan",
-        "id": "bryan-catacutan"
+        "name": "Jay Beltran",
+        "id": "jay-beltran"
       }
     ],
     "officers": [
@@ -153,11 +153,11 @@
     ]
   },
   "monthly": {
-    "month": "Nov 02 to Nov 29, 2026",
-    "monthType": "T1M",
+    "month": "Nov 30, 2026 to Jan 03, 2027",
+    "monthType": "T2M",
     "entries": [
       {
-        "date": 2,
+        "date": 30,
         "month": 10,
         "day": "Mon",
         "time": "Any Activity",
@@ -166,8 +166,8 @@
         ]
       },
       {
-        "date": 3,
-        "month": 10,
+        "date": 1,
+        "month": 11,
         "day": "Tue",
         "time": "Any Activity",
         "names": [
@@ -175,8 +175,8 @@
         ]
       },
       {
-        "date": 4,
-        "month": 10,
+        "date": 2,
+        "month": 11,
         "day": "Wed",
         "time": "6:30 AM",
         "names": [
@@ -186,8 +186,8 @@
         ]
       },
       {
-        "date": 4,
-        "month": 10,
+        "date": 2,
+        "month": 11,
         "day": "Wed",
         "time": "8:00 PM",
         "names": [
@@ -197,8 +197,8 @@
         ]
       },
       {
-        "date": 5,
-        "month": 10,
+        "date": 3,
+        "month": 11,
         "day": "Thu",
         "time": "Any Activity",
         "names": [
@@ -206,8 +206,8 @@
         ]
       },
       {
-        "date": 6,
-        "month": 10,
+        "date": 4,
+        "month": 11,
         "day": "Fri",
         "time": "Any Activity",
         "names": [
@@ -215,19 +215,19 @@
         ]
       },
       {
-        "date": 7,
-        "month": 10,
+        "date": 5,
+        "month": 11,
         "day": "Sat",
         "time": "6:00 PM",
         "names": [
-          "Karez",
+          "Arden",
           "TBA",
-          "Ronnie"
+          "Robbie"
         ]
       },
       {
-        "date": 8,
-        "month": 10,
+        "date": 6,
+        "month": 11,
         "day": "Sun",
         "time": "8:00 AM",
         "names": [
@@ -237,8 +237,8 @@
         ]
       },
       {
-        "date": 9,
-        "month": 10,
+        "date": 7,
+        "month": 11,
         "day": "Mon",
         "time": "Any Activity",
         "names": [
@@ -246,8 +246,8 @@
         ]
       },
       {
-        "date": 10,
-        "month": 10,
+        "date": 8,
+        "month": 11,
         "day": "Tue",
         "time": "Any Activity",
         "names": [
@@ -255,30 +255,30 @@
         ]
       },
       {
-        "date": 11,
-        "month": 10,
+        "date": 9,
+        "month": 11,
         "day": "Wed",
         "time": "6:30 AM",
         "names": [
           "Jacob",
-          "AJ",
+          "TBA",
           "Jay"
         ]
       },
       {
-        "date": 11,
-        "month": 10,
+        "date": 9,
+        "month": 11,
         "day": "Wed",
         "time": "8:00 PM",
         "names": [
-          "Robbie",
-          "Jerick",
-          "Arden"
+          "Arden",
+          "TBA",
+          "Robbie"
         ]
       },
       {
-        "date": 12,
-        "month": 10,
+        "date": 10,
+        "month": 11,
         "day": "Thu",
         "time": "Any Activity",
         "names": [
@@ -286,8 +286,8 @@
         ]
       },
       {
-        "date": 13,
-        "month": 10,
+        "date": 11,
+        "month": 11,
         "day": "Fri",
         "time": "Any Activity",
         "names": [
@@ -295,30 +295,30 @@
         ]
       },
       {
-        "date": 14,
-        "month": 10,
+        "date": 12,
+        "month": 11,
         "day": "Sat",
         "time": "6:00 PM",
         "names": [
-          "Arden",
-          "Arien",
-          "Robbie"
+          "Karez",
+          "TBA",
+          "Arden"
         ]
       },
       {
-        "date": 15,
-        "month": 10,
+        "date": 13,
+        "month": 11,
         "day": "Sun",
         "time": "8:00 AM",
         "names": [
           "Jay",
-          "Neus",
+          "TBA",
           "Bryan"
         ]
       },
       {
-        "date": 16,
-        "month": 10,
+        "date": 14,
+        "month": 11,
         "day": "Mon",
         "time": "Any Activity",
         "names": [
@@ -326,8 +326,8 @@
         ]
       },
       {
-        "date": 17,
-        "month": 10,
+        "date": 15,
+        "month": 11,
         "day": "Tue",
         "time": "Any Activity",
         "names": [
@@ -335,30 +335,30 @@
         ]
       },
       {
-        "date": 18,
-        "month": 10,
+        "date": 16,
+        "month": 11,
         "day": "Wed",
         "time": "6:30 AM",
         "names": [
           "Jay",
-          "AJ",
+          "TBA",
           "Jacob"
         ]
       },
       {
-        "date": 18,
-        "month": 10,
+        "date": 16,
+        "month": 11,
         "day": "Wed",
         "time": "8:00 PM",
         "names": [
           "Robbie",
-          "Daniel",
+          "TBA",
           "Arden"
         ]
       },
       {
-        "date": 19,
-        "month": 10,
+        "date": 17,
+        "month": 11,
         "day": "Thu",
         "time": "Any Activity",
         "names": [
@@ -366,8 +366,8 @@
         ]
       },
       {
-        "date": 20,
-        "month": 10,
+        "date": 18,
+        "month": 11,
         "day": "Fri",
         "time": "Any Activity",
         "names": [
@@ -375,30 +375,30 @@
         ]
       },
       {
-        "date": 21,
-        "month": 10,
+        "date": 19,
+        "month": 11,
         "day": "Sat",
         "time": "6:00 PM",
         "names": [
           "Arden",
-          "Marseval",
+          "TBA",
           "Robbie"
         ]
       },
       {
-        "date": 22,
-        "month": 10,
+        "date": 20,
+        "month": 11,
         "day": "Sun",
         "time": "8:00 AM",
         "names": [
           "Bryan",
-          "Leinad",
+          "TBA",
           "Jay"
         ]
       },
       {
-        "date": 23,
-        "month": 10,
+        "date": 21,
+        "month": 11,
         "day": "Mon",
         "time": "Any Activity",
         "names": [
@@ -406,8 +406,8 @@
         ]
       },
       {
-        "date": 24,
-        "month": 10,
+        "date": 22,
+        "month": 11,
         "day": "Tue",
         "time": "Any Activity",
         "names": [
@@ -415,19 +415,99 @@
         ]
       },
       {
-        "date": 25,
-        "month": 10,
+        "date": 23,
+        "month": 11,
         "day": "Wed",
         "time": "6:30 AM",
         "names": [
           "Jacob",
           "TBA",
-          "Jay"
+          "HD Reserve"
+        ]
+      },
+      {
+        "date": 23,
+        "month": 11,
+        "day": "Wed",
+        "time": "8:00 PM",
+        "names": [
+          "Arden",
+          "TBA",
+          "Robbie"
+        ]
+      },
+      {
+        "date": 24,
+        "month": 11,
+        "day": "Thu",
+        "time": "Any Activity",
+        "names": [
+          "Arien"
         ]
       },
       {
         "date": 25,
-        "month": 10,
+        "month": 11,
+        "day": "Fri",
+        "time": "Any Activity",
+        "names": [
+          "Jonathan"
+        ]
+      },
+      {
+        "date": 26,
+        "month": 11,
+        "day": "Sat",
+        "time": "6:00 PM",
+        "names": [
+          "Karez",
+          "TBA",
+          "Arden"
+        ]
+      },
+      {
+        "date": 27,
+        "month": 11,
+        "day": "Sun",
+        "time": "8:00 AM",
+        "names": [
+          "Bryan",
+          "TBA",
+          "Ronnie"
+        ]
+      },
+      {
+        "date": 28,
+        "month": 11,
+        "day": "Mon",
+        "time": "Any Activity",
+        "names": [
+          "Ronnie"
+        ]
+      },
+      {
+        "date": 29,
+        "month": 11,
+        "day": "Tue",
+        "time": "Any Activity",
+        "names": [
+          "Arien"
+        ]
+      },
+      {
+        "date": 30,
+        "month": 11,
+        "day": "Wed",
+        "time": "6:30 AM",
+        "names": [
+          "Jacob",
+          "TBA",
+          "HD Reserve"
+        ]
+      },
+      {
+        "date": 30,
+        "month": 11,
         "day": "Wed",
         "time": "8:00 PM",
         "names": [
@@ -437,26 +517,26 @@
         ]
       },
       {
-        "date": 26,
-        "month": 10,
+        "date": 31,
+        "month": 11,
         "day": "Thu",
         "time": "Any Activity",
         "names": [
-          "Ronnie"
+          "Ethan"
         ]
       },
       {
-        "date": 27,
-        "month": 10,
+        "date": 1,
+        "month": 0,
         "day": "Fri",
         "time": "Any Activity",
         "names": [
-          "Jay"
+          "Jonathan"
         ]
       },
       {
-        "date": 28,
-        "month": 10,
+        "date": 2,
+        "month": 0,
         "day": "Sat",
         "time": "6:00 PM",
         "names": [
@@ -466,8 +546,8 @@
         ]
       },
       {
-        "date": 29,
-        "month": 10,
+        "date": 3,
+        "month": 0,
         "day": "Sun",
         "time": "8:00 AM",
         "names": [
@@ -612,5 +692,11 @@
     "Leadership": "071914",
     "Choir Leaders": "071914"
   },
-  "onLeave": []
+  "onLeave": [
+    {
+      "name": "Jay Beltran",
+      "from": "23 Dec 2026",
+      "to": "30 Dec 2026"
+    }
+  ]
 }
