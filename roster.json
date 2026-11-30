@@ -1,7 +1,7 @@
 {
   "rosterType": "T1R",
   "monthType": "T2M",
-  "resetToken": "20261130165923",
+  "resetToken": "20261130172402",
   "roster": {
     "weekLabel": "Nov 30 to Dec 06, 2026",
     "storageKey": "tsv_sigs_nov30todec062026",
@@ -153,7 +153,7 @@
     ]
   },
   "monthly": {
-    "month": "Nov 30 to Jan 03, 2027",
+    "month": "Nov 30, 2026 to Jan 03, 2027",
     "monthType": "T2M",
     "entries": [
       {
