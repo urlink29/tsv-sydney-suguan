@@ -1,38 +1,54 @@
 {
-  "rosterType": "T1R",
+  "rosterType": "T2R",
   "monthType": "T2M",
-  "resetToken": "20261130172402",
+  "resetToken": "20261207113812",
   "roster": {
-    "weekLabel": "Nov 30 to Dec 06, 2026",
-    "storageKey": "tsv_sigs_nov30todec062026",
+    "weekLabel": "Dec 07 to Dec 13, 2026",
+    "storageKey": "tsv_sigs_dec07todec132026",
     "rows": [
       {
         "day": "Mon",
-        "date": "30 Nov 2026",
-        "time": "PM - Any Activity",
+        "date": "07 Dec 2026",
+        "time": "AM - Panata",
+        "duty": "TSV Admin",
+        "name": "Jonathan Au",
+        "id": "jonathan-au"
+      },
+      {
+        "day": "Mon",
+        "date": "07 Dec 2026",
+        "time": "PM - Panata",
         "duty": "TSV Admin",
         "name": "Ronnie Cunanan",
         "id": "ronnie-cunanan"
       },
       {
         "day": "Tue",
-        "date": "01 Dec 2026",
-        "time": "PM - Any Activity",
+        "date": "08 Dec 2026",
+        "time": "AM - Panata",
+        "duty": "TSV Admin",
+        "name": "Jonathan Au",
+        "id": "jonathan-au"
+      },
+      {
+        "day": "Tue",
+        "date": "08 Dec 2026",
+        "time": "PM - Panata",
         "duty": "TSV Admin",
         "name": "Jay Beltran",
         "id": "jay-beltran"
       },
       {
         "day": "Wed",
-        "date": "02 Dec 2026",
+        "date": "09 Dec 2026",
         "time": "6:30 AM Worship Service",
         "duty": "TSV Admin",
-        "name": "Jay Beltran",
-        "id": "jay-beltran"
+        "name": "Jacob Abinguna",
+        "id": "jacob-abinguna"
       },
       {
         "day": "Wed",
-        "date": "02 Dec 2026",
+        "date": "09 Dec 2026",
         "time": "6:30 AM Worship Service",
         "duty": "HVO",
         "name": "TBA",
@@ -41,15 +57,15 @@
       },
       {
         "day": "Wed",
-        "date": "02 Dec 2026",
+        "date": "09 Dec 2026",
         "time": "6:30 AM Worship Service",
         "duty": "AV Monitor",
-        "name": "Jacob Abinguna",
-        "id": "jacob-abinguna"
+        "name": "Jay Beltran",
+        "id": "jay-beltran"
       },
       {
         "day": "Wed",
-        "date": "02 Dec 2026",
+        "date": "09 Dec 2026",
         "time": "8:00 PM Worship Service",
         "duty": "TSV Admin",
         "name": "Robbie Galvez",
@@ -57,7 +73,7 @@
       },
       {
         "day": "Wed",
-        "date": "02 Dec 2026",
+        "date": "09 Dec 2026",
         "time": "8:00 PM Worship Service",
         "duty": "HVO",
         "name": "TBA",
@@ -66,7 +82,7 @@
       },
       {
         "day": "Wed",
-        "date": "02 Dec 2026",
+        "date": "09 Dec 2026",
         "time": "8:00 PM Worship Service",
         "duty": "AV Monitor",
         "name": "Arden Galvez",
@@ -74,23 +90,47 @@
       },
       {
         "day": "Thu",
-        "date": "03 Dec 2026",
-        "time": "PM - Any Activity",
+        "date": "10 Dec 2026",
+        "time": "AM - Panata",
         "duty": "TSV Admin",
-        "name": "Ethan Au",
-        "id": "ethan-au"
+        "name": "Jonathan Au",
+        "id": "jonathan-au"
+      },
+      {
+        "day": "Thu",
+        "date": "10 Dec 2026",
+        "time": "PM - Panata",
+        "duty": "TSV Admin",
+        "name": "Arien",
+        "id": null
       },
       {
         "day": "Fri",
-        "date": "04 Dec 2026",
-        "time": "PM - Any Activity",
+        "date": "11 Dec 2026",
+        "time": "AM - Panata",
+        "duty": "TSV Admin",
+        "name": "Jonathan Au",
+        "id": "jonathan-au"
+      },
+      {
+        "day": "Fri",
+        "date": "11 Dec 2026",
+        "time": "PM - Panata",
+        "duty": "TSV Admin",
+        "name": "Arien",
+        "id": null
+      },
+      {
+        "day": "Sat",
+        "date": "12 Dec 2026",
+        "time": "AM - Panata",
         "duty": "TSV Admin",
         "name": "Jonathan Au",
         "id": "jonathan-au"
       },
       {
         "day": "Sat",
-        "date": "05 Dec 2026",
+        "date": "12 Dec 2026",
         "time": "6:00 PM Worship Service",
         "duty": "TSV Admin",
         "name": "Arden Galvez",
@@ -98,7 +138,7 @@
       },
       {
         "day": "Sat",
-        "date": "05 Dec 2026",
+        "date": "12 Dec 2026",
         "time": "6:00 PM Worship Service",
         "duty": "HVO",
         "name": "TBA",
@@ -107,7 +147,7 @@
       },
       {
         "day": "Sat",
-        "date": "05 Dec 2026",
+        "date": "12 Dec 2026",
         "time": "6:00 PM Worship Service",
         "duty": "AV Monitor",
         "name": "Robbie Galvez",
@@ -115,15 +155,15 @@
       },
       {
         "day": "Sun",
-        "date": "06 Dec 2026",
+        "date": "13 Dec 2026",
         "time": "8:00 AM Worship Service",
         "duty": "TSV Admin",
-        "name": "Bryan Catacutan",
-        "id": "bryan-catacutan"
+        "name": "Jay Beltran",
+        "id": "jay-beltran"
       },
       {
         "day": "Sun",
-        "date": "06 Dec 2026",
+        "date": "13 Dec 2026",
         "time": "8:00 AM Worship Service",
         "duty": "HVO",
         "name": "TBA",
@@ -132,11 +172,19 @@
       },
       {
         "day": "Sun",
-        "date": "06 Dec 2026",
+        "date": "13 Dec 2026",
         "time": "8:00 AM Worship Service",
         "duty": "AV Monitor",
-        "name": "Jay Beltran",
-        "id": "jay-beltran"
+        "name": "Bryan Catacutan",
+        "id": "bryan-catacutan"
+      },
+      {
+        "day": "Sun",
+        "date": "13 Dec 2026",
+        "time": "PM - Panata",
+        "duty": "TSV Admin",
+        "name": "Ronnie Cunanan",
+        "id": "ronnie-cunanan"
       }
     ],
     "officers": [
@@ -240,7 +288,16 @@
         "date": 7,
         "month": 11,
         "day": "Mon",
-        "time": "Any Activity",
+        "time": "AM - Panata",
+        "names": [
+          "Jonathan"
+        ]
+      },
+      {
+        "date": 7,
+        "month": 11,
+        "day": "Mon",
+        "time": "PM - Panata",
         "names": [
           "Ronnie"
         ]
@@ -249,7 +306,16 @@
         "date": 8,
         "month": 11,
         "day": "Tue",
-        "time": "Any Activity",
+        "time": "AM - Panata",
+        "names": [
+          "Jonathan"
+        ]
+      },
+      {
+        "date": 8,
+        "month": 11,
+        "day": "Tue",
+        "time": "PM - Panata",
         "names": [
           "Jay"
         ]
@@ -271,16 +337,25 @@
         "day": "Wed",
         "time": "8:00 PM",
         "names": [
-          "Arden",
+          "Robbie",
           "TBA",
-          "Robbie"
+          "Arden"
         ]
       },
       {
         "date": 10,
         "month": 11,
         "day": "Thu",
-        "time": "Any Activity",
+        "time": "AM - Panata",
+        "names": [
+          "Jonathan"
+        ]
+      },
+      {
+        "date": 10,
+        "month": 11,
+        "day": "Thu",
+        "time": "PM - Panata",
         "names": [
           "Arien"
         ]
@@ -289,7 +364,25 @@
         "date": 11,
         "month": 11,
         "day": "Fri",
-        "time": "Any Activity",
+        "time": "AM - Panata",
+        "names": [
+          "Jonathan"
+        ]
+      },
+      {
+        "date": 11,
+        "month": 11,
+        "day": "Fri",
+        "time": "PM - Panata",
+        "names": [
+          "Arien"
+        ]
+      },
+      {
+        "date": 12,
+        "month": 11,
+        "day": "Sat",
+        "time": "AM - Panata",
         "names": [
           "Jonathan"
         ]
@@ -300,9 +393,9 @@
         "day": "Sat",
         "time": "6:00 PM",
         "names": [
-          "Karez",
+          "Arden",
           "TBA",
-          "Arden"
+          "Robbie"
         ]
       },
       {
@@ -317,10 +410,28 @@
         ]
       },
       {
+        "date": 13,
+        "month": 11,
+        "day": "Sun",
+        "time": "PM - Panata",
+        "names": [
+          "Ronnie"
+        ]
+      },
+      {
         "date": 14,
         "month": 11,
         "day": "Mon",
-        "time": "Any Activity",
+        "time": "AM - Panata",
+        "names": [
+          "Jay"
+        ]
+      },
+      {
+        "date": 14,
+        "month": 11,
+        "day": "Mon",
+        "time": "PM - Panata",
         "names": [
           "Ronnie"
         ]
@@ -329,9 +440,18 @@
         "date": 15,
         "month": 11,
         "day": "Tue",
-        "time": "Any Activity",
+        "time": "AM - Panata",
         "names": [
           "Jay"
+        ]
+      },
+      {
+        "date": 15,
+        "month": 11,
+        "day": "Tue",
+        "time": "PM - Panata",
+        "names": [
+          "Karez"
         ]
       },
       {
@@ -360,18 +480,36 @@
         "date": 17,
         "month": 11,
         "day": "Thu",
-        "time": "Any Activity",
+        "time": "AM - Panata",
         "names": [
-          "Ethan"
+          "Jay"
+        ]
+      },
+      {
+        "date": 17,
+        "month": 11,
+        "day": "Thu",
+        "time": "PM - Panata",
+        "names": [
+          "Ronnie"
         ]
       },
       {
         "date": 18,
         "month": 11,
         "day": "Fri",
-        "time": "Any Activity",
+        "time": "AM - Panata",
         "names": [
-          "Jonathan"
+          "Jay"
+        ]
+      },
+      {
+        "date": 18,
+        "month": 11,
+        "day": "Fri",
+        "time": "PM - Panata",
+        "names": [
+          "Karez"
         ]
       },
       {
@@ -380,9 +518,9 @@
         "day": "Sat",
         "time": "6:00 PM",
         "names": [
-          "Arden",
+          "Karez",
           "TBA",
-          "Robbie"
+          "Arden"
         ]
       },
       {
