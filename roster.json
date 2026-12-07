@@ -1,7 +1,7 @@
 {
   "rosterType": "T2R",
   "monthType": "T2M",
-  "resetToken": "20261207113812",
+  "resetToken": null,
   "roster": {
     "weekLabel": "Dec 07 to Dec 13, 2026",
     "storageKey": "tsv_sigs_dec07todec132026",
@@ -19,8 +19,8 @@
         "date": "07 Dec 2026",
         "time": "PM - Panata",
         "duty": "TSV Admin",
-        "name": "Ronnie Cunanan",
-        "id": "ronnie-cunanan"
+        "name": "Ethan Au",
+        "id": "ethan-au"
       },
       {
         "day": "Tue",
@@ -35,8 +35,8 @@
         "date": "08 Dec 2026",
         "time": "PM - Panata",
         "duty": "TSV Admin",
-        "name": "Jay Beltran",
-        "id": "jay-beltran"
+        "name": "Ethan Au",
+        "id": "ethan-au"
       },
       {
         "day": "Wed",
@@ -101,8 +101,8 @@
         "date": "10 Dec 2026",
         "time": "PM - Panata",
         "duty": "TSV Admin",
-        "name": "Arien",
-        "id": null
+        "name": "Arien Maduli",
+        "id": "arien-maduli"
       },
       {
         "day": "Fri",
@@ -117,8 +117,8 @@
         "date": "11 Dec 2026",
         "time": "PM - Panata",
         "duty": "TSV Admin",
-        "name": "Arien",
-        "id": null
+        "name": "Arien Maduli",
+        "id": "arien-maduli"
       },
       {
         "day": "Sat",
@@ -299,7 +299,7 @@
         "day": "Mon",
         "time": "PM - Panata",
         "names": [
-          "Ronnie"
+          "Ethan"
         ]
       },
       {
@@ -317,7 +317,7 @@
         "day": "Tue",
         "time": "PM - Panata",
         "names": [
-          "Jay"
+          "Ethan"
         ]
       },
       {
