@@ -1,7 +1,7 @@
 {
   "rosterType": "T2R",
   "monthType": "T2M",
-  "resetToken": "20261214125235",
+  "resetToken": null,
   "roster": {
     "weekLabel": "Dec 14 to Dec 20, 2026",
     "storageKey": "tsv_sigs_dec14todec202026",
@@ -553,9 +553,9 @@
         "day": "Wed",
         "time": "8:00 PM",
         "names": [
-          "Arden",
+          "Robbie",
           "TBA",
-          "Robbie"
+          "Arden"
         ]
       },
       {
@@ -582,9 +582,9 @@
         "day": "Sat",
         "time": "6:00 PM",
         "names": [
-          "Karez",
+          "Arden",
           "TBA",
-          "Arden"
+          "Robbie"
         ]
       },
       {
