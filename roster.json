@@ -1,71 +1,71 @@
 {
   "rosterType": "T2R",
   "monthType": "T2M",
-  "resetToken": null,
+  "resetToken": "20261214123053",
   "roster": {
-    "weekLabel": "Dec 07 to Dec 13, 2026",
-    "storageKey": "tsv_sigs_dec07todec132026",
+    "weekLabel": "Dec 14 to Dec 20, 2026",
+    "storageKey": "tsv_sigs_dec14todec202026",
     "rows": [
       {
         "day": "Mon",
-        "date": "07 Dec 2026",
+        "date": "14 Dec 2026",
         "time": "AM - Panata",
         "duty": "TSV Admin",
-        "name": "Jonathan Au",
-        "id": "jonathan-au"
+        "name": "Jay Beltran",
+        "id": "jay-beltran"
       },
       {
         "day": "Mon",
-        "date": "07 Dec 2026",
+        "date": "14 Dec 2026",
         "time": "PM - Panata",
         "duty": "TSV Admin",
-        "name": "Ethan Au",
-        "id": "ethan-au"
+        "name": "Ronnie Cunanan",
+        "id": "ronnie-cunanan"
       },
       {
         "day": "Tue",
-        "date": "08 Dec 2026",
+        "date": "15 Dec 2026",
         "time": "AM - Panata",
         "duty": "TSV Admin",
-        "name": "Jonathan Au",
-        "id": "jonathan-au"
+        "name": "Jay Beltran",
+        "id": "jay-beltran"
       },
       {
         "day": "Tue",
-        "date": "08 Dec 2026",
+        "date": "15 Dec 2026",
         "time": "PM - Panata",
         "duty": "TSV Admin",
-        "name": "Ethan Au",
-        "id": "ethan-au"
+        "name": "Karez Bartolo",
+        "id": "karez-bartolo"
       },
       {
         "day": "Wed",
-        "date": "09 Dec 2026",
+        "date": "16 Dec 2026",
         "time": "6:30 AM Worship Service",
         "duty": "TSV Admin",
+        "name": "Jay Beltran",
+        "id": "jay-beltran"
+      },
+      {
+        "day": "Wed",
+        "date": "16 Dec 2026",
+        "time": "6:30 AM Worship Service",
+        "duty": "HVO",
+        "name": "TBA",
+        "id": null,
+        "skip": "Pre-Assigned"
+      },
+      {
+        "day": "Wed",
+        "date": "16 Dec 2026",
+        "time": "6:30 AM Worship Service",
+        "duty": "AV Monitor",
         "name": "Jacob Abinguna",
         "id": "jacob-abinguna"
       },
       {
         "day": "Wed",
-        "date": "09 Dec 2026",
-        "time": "6:30 AM Worship Service",
-        "duty": "HVO",
-        "name": "TBA",
-        "id": null,
-        "skip": "Pre-Assigned"
-      },
-      {
-        "day": "Wed",
-        "date": "09 Dec 2026",
-        "time": "6:30 AM Worship Service",
-        "duty": "AV Monitor",
-        "name": "Jay Beltran",
-        "id": "jay-beltran"
-      },
-      {
-        "day": "Wed",
-        "date": "09 Dec 2026",
+        "date": "16 Dec 2026",
         "time": "8:00 PM Worship Service",
         "duty": "TSV Admin",
         "name": "Robbie Galvez",
@@ -73,7 +73,7 @@
       },
       {
         "day": "Wed",
-        "date": "09 Dec 2026",
+        "date": "16 Dec 2026",
         "time": "8:00 PM Worship Service",
         "duty": "HVO",
         "name": "TBA",
@@ -82,7 +82,7 @@
       },
       {
         "day": "Wed",
-        "date": "09 Dec 2026",
+        "date": "16 Dec 2026",
         "time": "8:00 PM Worship Service",
         "duty": "AV Monitor",
         "name": "Arden Galvez",
@@ -90,101 +90,85 @@
       },
       {
         "day": "Thu",
-        "date": "10 Dec 2026",
+        "date": "17 Dec 2026",
         "time": "AM - Panata",
-        "duty": "TSV Admin",
-        "name": "Jonathan Au",
-        "id": "jonathan-au"
-      },
-      {
-        "day": "Thu",
-        "date": "10 Dec 2026",
-        "time": "PM - Panata",
-        "duty": "TSV Admin",
-        "name": "Arien Maduli",
-        "id": "arien-maduli"
-      },
-      {
-        "day": "Fri",
-        "date": "11 Dec 2026",
-        "time": "AM - Panata",
-        "duty": "TSV Admin",
-        "name": "Jonathan Au",
-        "id": "jonathan-au"
-      },
-      {
-        "day": "Fri",
-        "date": "11 Dec 2026",
-        "time": "PM - Panata",
-        "duty": "TSV Admin",
-        "name": "Arien Maduli",
-        "id": "arien-maduli"
-      },
-      {
-        "day": "Sat",
-        "date": "12 Dec 2026",
-        "time": "AM - Panata",
-        "duty": "TSV Admin",
-        "name": "Jonathan Au",
-        "id": "jonathan-au"
-      },
-      {
-        "day": "Sat",
-        "date": "12 Dec 2026",
-        "time": "6:00 PM Worship Service",
-        "duty": "TSV Admin",
-        "name": "Arden Galvez",
-        "id": "arden-galvez"
-      },
-      {
-        "day": "Sat",
-        "date": "12 Dec 2026",
-        "time": "6:00 PM Worship Service",
-        "duty": "HVO",
-        "name": "TBA",
-        "id": null,
-        "skip": "Pre-Assigned"
-      },
-      {
-        "day": "Sat",
-        "date": "12 Dec 2026",
-        "time": "6:00 PM Worship Service",
-        "duty": "AV Monitor",
-        "name": "Robbie Galvez",
-        "id": "robbie-galvez"
-      },
-      {
-        "day": "Sun",
-        "date": "13 Dec 2026",
-        "time": "8:00 AM Worship Service",
         "duty": "TSV Admin",
         "name": "Jay Beltran",
         "id": "jay-beltran"
       },
       {
-        "day": "Sun",
-        "date": "13 Dec 2026",
-        "time": "8:00 AM Worship Service",
+        "day": "Thu",
+        "date": "17 Dec 2026",
+        "time": "PM - Panata",
+        "duty": "TSV Admin",
+        "name": "Ronnie Cunanan",
+        "id": "ronnie-cunanan"
+      },
+      {
+        "day": "Fri",
+        "date": "18 Dec 2026",
+        "time": "AM - Panata",
+        "duty": "TSV Admin",
+        "name": "Jay Beltran",
+        "id": "jay-beltran"
+      },
+      {
+        "day": "Fri",
+        "date": "18 Dec 2026",
+        "time": "PM - Panata",
+        "duty": "TSV Admin",
+        "name": "Karez Bartolo",
+        "id": "karez-bartolo"
+      },
+      {
+        "day": "Sat",
+        "date": "19 Dec 2026",
+        "time": "6:00 PM Thanksgiving",
+        "duty": "TSV Admin",
+        "name": "Karez Bartolo",
+        "id": "karez-bartolo"
+      },
+      {
+        "day": "Sat",
+        "date": "19 Dec 2026",
+        "time": "6:00 PM Thanksgiving",
         "duty": "HVO",
         "name": "TBA",
         "id": null,
         "skip": "Pre-Assigned"
       },
       {
-        "day": "Sun",
-        "date": "13 Dec 2026",
-        "time": "8:00 AM Worship Service",
+        "day": "Sat",
+        "date": "19 Dec 2026",
+        "time": "6:00 PM Thanksgiving",
         "duty": "AV Monitor",
+        "name": "Arden Galvez",
+        "id": "arden-galvez"
+      },
+      {
+        "day": "Sun",
+        "date": "20 Dec 2026",
+        "time": "8:00 AM Thanksgiving",
+        "duty": "TSV Admin",
         "name": "Bryan Catacutan",
         "id": "bryan-catacutan"
       },
       {
         "day": "Sun",
-        "date": "13 Dec 2026",
-        "time": "PM - Panata",
-        "duty": "TSV Admin",
-        "name": "Ronnie Cunanan",
-        "id": "ronnie-cunanan"
+        "date": "20 Dec 2026",
+        "time": "8:00 AM Thanksgiving",
+        "duty": "HVO",
+        "name": "TBA",
+        "id": null,
+        "skip": "Pre-Assigned"
+      },
+      {
+        "day": "Sun",
+        "date": "20 Dec 2026",
+        "time": "8:00 AM Thanksgiving",
+        "duty": "AV Monitor",
+        "name": "Jay Beltran",
+        "id": "jay-beltran"
       }
     ],
     "officers": [
