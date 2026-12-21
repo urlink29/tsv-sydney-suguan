@@ -1,7 +1,7 @@
 {
   "rosterType": "T1R",
   "monthType": "T2M",
-  "resetToken": "20261221110612",
+  "resetToken": "20261221112207",
   "roster": {
     "weekLabel": "Dec 21 to Dec 27, 2026",
     "storageKey": "tsv_sigs_dec21todec272026",
@@ -9,7 +9,7 @@
       {
         "day": "Mon",
         "date": "21 Dec 2026",
-        "time": "Any Activity",
+        "time": "PM - Any Activity",
         "duty": "TSV Admin",
         "name": "Ronnie Cunanan",
         "id": "ronnie-cunanan"
@@ -17,7 +17,7 @@
       {
         "day": "Tue",
         "date": "22 Dec 2026",
-        "time": "Any Activity",
+        "time": "PM - Any Activity",
         "duty": "TSV Admin",
         "name": "Jacob Abinguna",
         "id": "jacob-abinguna"
@@ -76,15 +76,7 @@
       {
         "day": "Thu",
         "date": "24 Dec 2026",
-        "time": "8:00 PM Worship Service",
-        "duty": "TSV Admin",
-        "name": "",
-        "id": null
-      },
-      {
-        "day": "Thu",
-        "date": "24 Dec 2026",
-        "time": "Any Activity",
+        "time": "PM - Any Activity",
         "duty": "TSV Admin",
         "name": "Arien Maduli",
         "id": "arien-maduli"
@@ -92,15 +84,7 @@
       {
         "day": "Fri",
         "date": "25 Dec 2026",
-        "time": "Any Activity",
-        "duty": "TSV Admin",
-        "name": "",
-        "id": null
-      },
-      {
-        "day": "Fri",
-        "date": "25 Dec 2026",
-        "time": "Baptism",
+        "time": "PM - Baptism",
         "duty": "TSV Admin",
         "name": "Ronnie Cunanan",
         "id": "ronnie-cunanan"
