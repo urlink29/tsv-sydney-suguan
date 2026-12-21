@@ -1,7 +1,7 @@
 {
   "rosterType": "T1R",
   "monthType": "T2M",
-  "resetToken": "20261221110134",
+  "resetToken": "20261221110612",
   "roster": {
     "weekLabel": "Dec 21 to Dec 27, 2026",
     "storageKey": "tsv_sigs_dec21todec272026",
@@ -108,7 +108,7 @@
       {
         "day": "Sat",
         "date": "26 Dec 2026",
-        "time": "6:00 PM Thanksgiving",
+        "time": "6:00 PM Worship Service",
         "duty": "TSV Admin",
         "name": "Arden Galvez",
         "id": "arden-galvez"
@@ -116,7 +116,7 @@
       {
         "day": "Sat",
         "date": "26 Dec 2026",
-        "time": "6:00 PM Thanksgiving",
+        "time": "6:00 PM Worship Service",
         "duty": "HVO",
         "name": "TBA",
         "id": null,
@@ -125,7 +125,7 @@
       {
         "day": "Sat",
         "date": "26 Dec 2026",
-        "time": "6:00 PM Thanksgiving",
+        "time": "6:00 PM Worship Service",
         "duty": "AV Monitor",
         "name": "Robbie Galvez",
         "id": "robbie-galvez"
@@ -133,7 +133,7 @@
       {
         "day": "Sun",
         "date": "27 Dec 2026",
-        "time": "8:00 AM Thanksgiving",
+        "time": "8:00 AM Worship Service",
         "duty": "TSV Admin",
         "name": "Bryan Catacutan",
         "id": "bryan-catacutan"
@@ -141,7 +141,7 @@
       {
         "day": "Sun",
         "date": "27 Dec 2026",
-        "time": "8:00 AM Thanksgiving",
+        "time": "8:00 AM Worship Service",
         "duty": "HVO",
         "name": "TBA",
         "id": null,
@@ -150,7 +150,7 @@
       {
         "day": "Sun",
         "date": "27 Dec 2026",
-        "time": "8:00 AM Thanksgiving",
+        "time": "8:00 AM Worship Service",
         "duty": "AV Monitor",
         "name": "Ronnie Cunanan",
         "id": "ronnie-cunanan"
