@@ -1,54 +1,38 @@
 {
-  "rosterType": "T2R",
+  "rosterType": "T1R",
   "monthType": "T2M",
-  "resetToken": null,
+  "resetToken": "20261221110134",
   "roster": {
-    "weekLabel": "Dec 14 to Dec 20, 2026",
-    "storageKey": "tsv_sigs_dec14todec202026",
+    "weekLabel": "Dec 21 to Dec 27, 2026",
+    "storageKey": "tsv_sigs_dec21todec272026",
     "rows": [
       {
         "day": "Mon",
-        "date": "14 Dec 2026",
-        "time": "AM - Panata",
+        "date": "21 Dec 2026",
+        "time": "Any Activity",
         "duty": "TSV Admin",
-        "name": "Jay Beltran",
-        "id": "jay-beltran"
-      },
-      {
-        "day": "Mon",
-        "date": "14 Dec 2026",
-        "time": "PM - Panata",
-        "duty": "TSV Admin",
-        "name": "Ethan Au",
-        "id": "ethan-au"
+        "name": "Ronnie Cunanan",
+        "id": "ronnie-cunanan"
       },
       {
         "day": "Tue",
-        "date": "15 Dec 2026",
-        "time": "AM - Panata",
+        "date": "22 Dec 2026",
+        "time": "Any Activity",
         "duty": "TSV Admin",
-        "name": "Jay Beltran",
-        "id": "jay-beltran"
-      },
-      {
-        "day": "Tue",
-        "date": "15 Dec 2026",
-        "time": "PM - Panata",
-        "duty": "TSV Admin",
-        "name": "Karez Bartolo",
-        "id": "karez-bartolo"
+        "name": "Jacob Abinguna",
+        "id": "jacob-abinguna"
       },
       {
         "day": "Wed",
-        "date": "16 Dec 2026",
+        "date": "23 Dec 2026",
         "time": "6:30 AM Worship Service",
         "duty": "TSV Admin",
-        "name": "Jay Beltran",
-        "id": "jay-beltran"
+        "name": "Jacob Abinguna",
+        "id": "jacob-abinguna"
       },
       {
         "day": "Wed",
-        "date": "16 Dec 2026",
+        "date": "23 Dec 2026",
         "time": "6:30 AM Worship Service",
         "duty": "HVO",
         "name": "TBA",
@@ -57,15 +41,16 @@
       },
       {
         "day": "Wed",
-        "date": "16 Dec 2026",
+        "date": "23 Dec 2026",
         "time": "6:30 AM Worship Service",
         "duty": "AV Monitor",
-        "name": "Jacob Abinguna",
-        "id": "jacob-abinguna"
+        "name": "HD Reserve",
+        "id": null,
+        "skip": "Not Applicable"
       },
       {
         "day": "Wed",
-        "date": "16 Dec 2026",
+        "date": "23 Dec 2026",
         "time": "8:00 PM Worship Service",
         "duty": "TSV Admin",
         "name": "Robbie Galvez",
@@ -73,7 +58,7 @@
       },
       {
         "day": "Wed",
-        "date": "16 Dec 2026",
+        "date": "23 Dec 2026",
         "time": "8:00 PM Worship Service",
         "duty": "HVO",
         "name": "TBA",
@@ -82,7 +67,7 @@
       },
       {
         "day": "Wed",
-        "date": "16 Dec 2026",
+        "date": "23 Dec 2026",
         "time": "8:00 PM Worship Service",
         "duty": "AV Monitor",
         "name": "Arden Galvez",
@@ -90,47 +75,47 @@
       },
       {
         "day": "Thu",
-        "date": "17 Dec 2026",
-        "time": "AM - Panata",
+        "date": "24 Dec 2026",
+        "time": "8:00 PM Worship Service",
         "duty": "TSV Admin",
-        "name": "Jay Beltran",
-        "id": "jay-beltran"
+        "name": "",
+        "id": null
       },
       {
         "day": "Thu",
-        "date": "17 Dec 2026",
-        "time": "PM - Panata",
+        "date": "24 Dec 2026",
+        "time": "Any Activity",
         "duty": "TSV Admin",
-        "name": "Ethan Au",
-        "id": "ethan-au"
+        "name": "Arien Maduli",
+        "id": "arien-maduli"
       },
       {
         "day": "Fri",
-        "date": "18 Dec 2026",
-        "time": "AM - Panata",
+        "date": "25 Dec 2026",
+        "time": "Any Activity",
         "duty": "TSV Admin",
-        "name": "Jay Beltran",
-        "id": "jay-beltran"
+        "name": "",
+        "id": null
       },
       {
         "day": "Fri",
-        "date": "18 Dec 2026",
-        "time": "PM - Panata",
+        "date": "25 Dec 2026",
+        "time": "Baptism",
         "duty": "TSV Admin",
-        "name": "Karez Bartolo",
-        "id": "karez-bartolo"
+        "name": "Ronnie Cunanan",
+        "id": "ronnie-cunanan"
       },
       {
         "day": "Sat",
-        "date": "19 Dec 2026",
+        "date": "26 Dec 2026",
         "time": "6:00 PM Thanksgiving",
         "duty": "TSV Admin",
-        "name": "Karez Bartolo",
-        "id": "karez-bartolo"
+        "name": "Arden Galvez",
+        "id": "arden-galvez"
       },
       {
         "day": "Sat",
-        "date": "19 Dec 2026",
+        "date": "26 Dec 2026",
         "time": "6:00 PM Thanksgiving",
         "duty": "HVO",
         "name": "TBA",
@@ -139,15 +124,15 @@
       },
       {
         "day": "Sat",
-        "date": "19 Dec 2026",
+        "date": "26 Dec 2026",
         "time": "6:00 PM Thanksgiving",
         "duty": "AV Monitor",
-        "name": "Arden Galvez",
-        "id": "arden-galvez"
+        "name": "Robbie Galvez",
+        "id": "robbie-galvez"
       },
       {
         "day": "Sun",
-        "date": "20 Dec 2026",
+        "date": "27 Dec 2026",
         "time": "8:00 AM Thanksgiving",
         "duty": "TSV Admin",
         "name": "Bryan Catacutan",
@@ -155,7 +140,7 @@
       },
       {
         "day": "Sun",
-        "date": "20 Dec 2026",
+        "date": "27 Dec 2026",
         "time": "8:00 AM Thanksgiving",
         "duty": "HVO",
         "name": "TBA",
@@ -164,11 +149,11 @@
       },
       {
         "day": "Sun",
-        "date": "20 Dec 2026",
+        "date": "27 Dec 2026",
         "time": "8:00 AM Thanksgiving",
         "duty": "AV Monitor",
-        "name": "Jay Beltran",
-        "id": "jay-beltran"
+        "name": "Ronnie Cunanan",
+        "id": "ronnie-cunanan"
       }
     ],
     "officers": [
@@ -533,7 +518,7 @@
         "day": "Tue",
         "time": "Any Activity",
         "names": [
-          "Jay"
+          "Jacob"
         ]
       },
       {
@@ -571,9 +556,9 @@
         "date": 25,
         "month": 11,
         "day": "Fri",
-        "time": "Any Activity",
+        "time": "Baptism",
         "names": [
-          "Jonathan"
+          "Ronnie"
         ]
       },
       {
@@ -816,9 +801,24 @@
   },
   "onLeave": [
     {
+      "name": "Jonathan Au",
+      "from": "21 Dec 2026",
+      "to": "25 Dec 2026"
+    },
+    {
+      "name": "Ethan Au",
+      "from": "21 Dec 2026",
+      "to": "25 Dec 2026"
+    },
+    {
       "name": "Jay Beltran",
       "from": "23 Dec 2026",
       "to": "30 Dec 2026"
+    },
+    {
+      "name": "Karez Bartolo",
+      "from": "21 Dec 2026",
+      "to": "11 Jan 2027"
     }
   ]
 }
