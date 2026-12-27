@@ -1,30 +1,30 @@
 {
   "rosterType": "T1R",
   "monthType": "T2M",
-  "resetToken": "20261221112207",
+  "resetToken": "20261228085001",
   "roster": {
-    "weekLabel": "Dec 21 to Dec 27, 2026",
-    "storageKey": "tsv_sigs_dec21todec272026",
+    "weekLabel": "Dec 28 to Jan 03, 2026",
+    "storageKey": "tsv_sigs_dec28tojan032026",
     "rows": [
       {
         "day": "Mon",
-        "date": "21 Dec 2026",
-        "time": "PM - Any Activity",
+        "date": "28 Dec 2026",
+        "time": "PM - Year End Prayer",
         "duty": "TSV Admin",
         "name": "Ronnie Cunanan",
         "id": "ronnie-cunanan"
       },
       {
         "day": "Tue",
-        "date": "22 Dec 2026",
+        "date": "29 Dec 2026",
         "time": "PM - Any Activity",
         "duty": "TSV Admin",
-        "name": "Jacob Abinguna",
-        "id": "jacob-abinguna"
+        "name": "Arien Maduli",
+        "id": "arien-maduli"
       },
       {
         "day": "Wed",
-        "date": "23 Dec 2026",
+        "date": "30 Dec 2026",
         "time": "6:30 AM Worship Service",
         "duty": "TSV Admin",
         "name": "Jacob Abinguna",
@@ -32,7 +32,7 @@
       },
       {
         "day": "Wed",
-        "date": "23 Dec 2026",
+        "date": "30 Dec 2026",
         "time": "6:30 AM Worship Service",
         "duty": "HVO",
         "name": "TBA",
@@ -41,7 +41,7 @@
       },
       {
         "day": "Wed",
-        "date": "23 Dec 2026",
+        "date": "30 Dec 2026",
         "time": "6:30 AM Worship Service",
         "duty": "AV Monitor",
         "name": "HD Reserve",
@@ -50,7 +50,7 @@
       },
       {
         "day": "Wed",
-        "date": "23 Dec 2026",
+        "date": "30 Dec 2026",
         "time": "8:00 PM Worship Service",
         "duty": "TSV Admin",
         "name": "Robbie Galvez",
@@ -58,7 +58,7 @@
       },
       {
         "day": "Wed",
-        "date": "23 Dec 2026",
+        "date": "30 Dec 2026",
         "time": "8:00 PM Worship Service",
         "duty": "HVO",
         "name": "TBA",
@@ -67,7 +67,7 @@
       },
       {
         "day": "Wed",
-        "date": "23 Dec 2026",
+        "date": "30 Dec 2026",
         "time": "8:00 PM Worship Service",
         "duty": "AV Monitor",
         "name": "Arden Galvez",
@@ -75,23 +75,23 @@
       },
       {
         "day": "Thu",
-        "date": "24 Dec 2026",
+        "date": "31 Dec 2026",
         "time": "PM - Any Activity",
         "duty": "TSV Admin",
-        "name": "Arien Maduli",
-        "id": "arien-maduli"
+        "name": "Ethan Au",
+        "id": "ethan-au"
       },
       {
         "day": "Fri",
-        "date": "25 Dec 2026",
-        "time": "PM - Baptism",
+        "date": "01 Jan 2027",
+        "time": "PM - Any Activity",
         "duty": "TSV Admin",
-        "name": "Ronnie Cunanan",
-        "id": "ronnie-cunanan"
+        "name": "Jonathan Au",
+        "id": "jonathan-au"
       },
       {
         "day": "Sat",
-        "date": "26 Dec 2026",
+        "date": "02 Jan 2027",
         "time": "6:00 PM Worship Service",
         "duty": "TSV Admin",
         "name": "Arden Galvez",
@@ -99,7 +99,7 @@
       },
       {
         "day": "Sat",
-        "date": "26 Dec 2026",
+        "date": "02 Jan 2027",
         "time": "6:00 PM Worship Service",
         "duty": "HVO",
         "name": "TBA",
@@ -108,7 +108,7 @@
       },
       {
         "day": "Sat",
-        "date": "26 Dec 2026",
+        "date": "02 Jan 2027",
         "time": "6:00 PM Worship Service",
         "duty": "AV Monitor",
         "name": "Robbie Galvez",
@@ -116,15 +116,15 @@
       },
       {
         "day": "Sun",
-        "date": "27 Dec 2026",
+        "date": "03 Jan 2027",
         "time": "8:00 AM Worship Service",
         "duty": "TSV Admin",
-        "name": "Bryan Catacutan",
-        "id": "bryan-catacutan"
+        "name": "Jay Beltran",
+        "id": "jay-beltran"
       },
       {
         "day": "Sun",
-        "date": "27 Dec 2026",
+        "date": "03 Jan 2027",
         "time": "8:00 AM Worship Service",
         "duty": "HVO",
         "name": "TBA",
@@ -133,11 +133,11 @@
       },
       {
         "day": "Sun",
-        "date": "27 Dec 2026",
+        "date": "03 Jan 2027",
         "time": "8:00 AM Worship Service",
         "duty": "AV Monitor",
-        "name": "Ronnie Cunanan",
-        "id": "ronnie-cunanan"
+        "name": "Bryan Catacutan",
+        "id": "bryan-catacutan"
       }
     ],
     "officers": [
@@ -784,16 +784,6 @@
     "Choir Leaders": "071914"
   },
   "onLeave": [
-    {
-      "name": "Jonathan Au",
-      "from": "21 Dec 2026",
-      "to": "25 Dec 2026"
-    },
-    {
-      "name": "Ethan Au",
-      "from": "21 Dec 2026",
-      "to": "25 Dec 2026"
-    },
     {
       "name": "Jay Beltran",
       "from": "23 Dec 2026",
